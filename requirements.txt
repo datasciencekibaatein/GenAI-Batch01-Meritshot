@@ -4,3 +4,8 @@ dotenv
 
 
 ipykernel
+
+langchain 
+langchain-core 
+langchain-groq 
+python-dotenv
