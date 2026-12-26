@@ -8,6 +8,9 @@ ipykernel
 langchain 
 langchain-core 
 langchain-groq 
+langchain_text_splitters 
 python-dotenv
 
 sentence-transformers
+
+chromadb
